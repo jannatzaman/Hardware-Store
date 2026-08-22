@@ -22,7 +22,6 @@ if (contactForm) {
 
     contactForm.addEventListener("submit", function (event) {
 
-        // Stop normal form submission
         event.preventDefault();
 
         // Get values from form
@@ -36,14 +35,8 @@ if (contactForm) {
             return;
         }
 
-        // =====================================
-        // IMPORTANT:
-        // Replace this number with store's
-        // actual WhatsApp number.
-        // Pakistan country code = 92
-        // =====================================
-
-        const whatsappNumber = "923001234567";
+       
+        const whatsappNumber = "03284817982";
 
         // Create WhatsApp message
         const whatsappMessage =
